@@ -1,10 +1,10 @@
 {
-    "version": "2.2.5",
+    "version": "2.2.8",
     "description": "Software uninstaller with support for additional cleanup of registries/files",
     "homepage": "https://www.revouninstaller.com/products/revo-registry-cleaner-pro/",
     "license": "Shareware",
-    "url": "https://revoregcleaner.b-cdn.net/rrc225/RRC_ProPortable.zip",
-    "hash": "c0646ceeb79e05d96f496e77117eda2a48d1b5cb7f1eb72a9f90e3b2ba3ee4d1",
+    "url": "https://revoregcleaner.b-cdn.net/rrc228/RRC_ProPortable.zip",
+    "hash": "b4e6008ab4903e04860fc1201f7573b72a851469e51e2700a0893deb967c6e8c",
     "extract_dir": "Revo Registry Cleaner Portable",
     "shortcuts": [
         [
