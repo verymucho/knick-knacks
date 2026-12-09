@@ -2,7 +2,7 @@
     "version": "12.3.0.190",
     "description": "InnoExtractor is a powerful application that helps you to unpack Inno Setup installers using InnoUnp technology.",
     "homepage": "http://www.havysoft.cl/innoextractor.html",
-    "license": "Shareware",
+    "license": "Liteware",
     "url": "http://www.havysoft.cl/download/IE_Install.zip",
     "hash": "48601ca44edd7acbbe4469305faf9dde64673a636041defdea7d218c0cb32e44",
     "installer": {
@@ -18,8 +18,8 @@
         ]
     ],
     "checkver": {
-        "url": "http://www.havysoft.cl/descargar.html",
-        "regex": "(\\d+\\.\\d+\\.\\d+\\.\\d+)"
+        "url": "http://mtupdates.altervista.org/download/IE.currver",
+        "regex": "AppCurrentVersionText=([\\d.]+)"
     },
     "autoupdate": {
         "url": "http://www.havysoft.cl/download/IE_Install.zip"
