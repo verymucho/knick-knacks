@@ -1,11 +1,11 @@
 {
-    "version": "2611.2880.0",
+    "version": "2612.2883.0",
     "description": "Find the latest version and download URL for various Windows apps (Evergreen alternative)",
     "homepage": "https://github.com/EUCPilots/evergreen-module",
     "license": "MIT",
-    "url": "https://github.com/EUCPilots/evergreen-module/archive/refs/tags/v2611.2880.0.zip",
-    "hash": "64586e28cf908ae2f61485ae5eb20180a7450a07ed23953b5ef6c3a29124e5ab",
-    "extract_dir": "evergreen-module-2611.2880.0\\Evergreen",
+    "url": "https://github.com/EUCPilots/evergreen-module/archive/refs/tags/v2612.2883.0.zip",
+    "hash": "0d1d5e2c01d6d79c0d9edc42bbb91f8b8dfc5ff696d52c62a824039b0a401815",
+    "extract_dir": "evergreen-module-2612.2883.0\\Evergreen",
     "psmodule": {
         "name": "Evergreen"
     },
