@@ -1,12 +1,12 @@
 {
-    "version": "2021",
+    "version": "2022",
     "description": "A cross-platform software to find duplicated video (and image) files on hard disk based on similarity.",
     "homepage": "http://www.exiv2.org/",
     "license": "GPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/Exiv2/exiv2/actions/runs/49153085843/exiv2-x64-windows-2022.zip",
-            "hash": "f27f622837eb4b715f65f34bddb49355513db77652c53cdf95d7c4c9e24c4d64"
+            "url": "https://nightly.link/Exiv2/exiv2/actions/runs/49396938486/exiv2-x64-windows-2022.zip",
+            "hash": "5a996c0f56194abbe4eec038eb9fea9de2b08058799acc498a89e37cc77b4c08"
         }
     },
     "pre_install": [
