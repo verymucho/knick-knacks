@@ -1,15 +1,15 @@
 {
-    "version": "4.0.0a1",
+    "version": "4.0.0b1",
     "description": "Collection of shell extensions that provide File Explorer thumbnails for a variety of video formats.",
     "homepage": "https://github.com/Xanashi/Icaros",
     "license": "Freeware",
     "url": [
-        "https://github.com/Xanashi/Icaros/releases/download/v4.0.0a1/Icaros_v4.0.0_a1.zip",
-        "https://github.com/Xanashi/Icaros/releases/download/v4.0.0a1/Atlas.zip"
+        "https://github.com/Xanashi/Icaros/releases/download/v4.0.0b1/Icaros_v4.0.0_b1.zip",
+        "https://github.com/Xanashi/Icaros/releases/download/v4.0.0b1/Atlas.zip"
     ],
     "hash": [
-        "79b25c3ac0518c286142c281e11ec583437d14fb30ff212b7c6cede93647f2aa",
-        "c6615065c2881a63ef3c4b2899a64acad2322cf0f74e036e431f4d656d1a0f9b"
+        "c6599011a4b2bdb456587c2e5f0adf4a8285515798f910c87dfa527e98de964b",
+        "3633c40709c1aa5a2140909190ac62aa939ce4a75b58b1d399bb50b5f1a1760c"
     ],
     "pre_install": [
         "if (!(is_admin)) {",
