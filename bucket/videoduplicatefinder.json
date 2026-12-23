@@ -1,5 +1,5 @@
 {
-    "version": "4.1-66a5a69",
+    "version": "4.1-b4b59ee",
     "description": "Cross-platform software to find duplicated video (and image) files on hard disk based on similiarity.",
     "homepage": "https://github.com/0x90d/videoduplicatefinder",
     "license": "GPLv3",
@@ -13,8 +13,8 @@
                 "https://github.com/0x90d/videoduplicatefinder/releases/download/4.1.x/CLI-win-x64.zip"
             ],
             "hash": [
-                "fcb1a37417f7d95efc1b0ffb2ceb5e424860a8f23b83b687c08e4e1e9b5b9b03",
-                "021222177c36bc7353be16ca5fff2ce2ce27384b4a7cdc2020270b41b4fca462"
+                "a83ac645a107bc068d361b2de7ad25b558c63958cc8a52936898fb27c9a6b9ce",
+                "5510e85f643c46bbb8965510dce54ea66e95fe007e8281dfb17df2392e403d53"
             ]
         }
     },
