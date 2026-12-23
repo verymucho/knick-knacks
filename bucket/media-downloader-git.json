@@ -1,12 +1,12 @@
 {
-    "version": "5.6.9.202612221505",
+    "version": "5.6.9.202612230817",
     "description": "A Qt/C++ front-end to yt-dlp, youtube-dl, gallery-dl, lux, you-get, svtplay-dl, aria2c, wget and safari books.",
     "homepage": "https://github.com/mhogomchungu/media-downloader",
     "license": "GPL-2.0",
     "architecture": {
         "64bit": {
             "url": "https://github.com/mhogomchungu/media-downloader-git/releases/download/0.0.0/MediaDownloaderQt6.git.zip",
-            "hash": "2013faccba71c3acfed92dce7475bca8b7b07bdc152989712ac3ed77d5b3479b",
+            "hash": "d238c886ffa9ebe4e5e6178615332216e352f5a1e305e33879d0d19aa3a70166",
             "extract_dir": "MediaDownloaderQt6.git"
         }
     },
