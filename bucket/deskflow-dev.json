@@ -1,5 +1,5 @@
 {
-    "version": "1.27.0.37",
+    "version": "1.27.0.38",
     "description": "Share a single keyboard and mouse between multiple computers.",
     "homepage": "https://deskflow.org",
     "license": "GPL-2.0",
@@ -13,12 +13,12 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/deskflow/deskflow/releases/download/continuous/deskflow-continuous-win-x64-portable.zip",
-            "hash": "fd44672e488ed423ba1cff8c686d8bbed30fadab6979e0baff02ae5f3d1f6f64",
+            "hash": "710effbaeb212fee8db41c9ab3fe9420a6fea19bdb9c5126ff121ab9de9da42d",
             "extract_dir": "deskflow-continuous-win-x64-portable"
         },
         "arm64": {
             "url": "https://github.com/deskflow/deskflow/releases/download/continuous/deskflow-continuous-win-arm64-portable.zip",
-            "hash": "c25290c25e8a1f470eb77c86663a3e0108b4d8d9799c872df38a5e21a3d75b53",
+            "hash": "9c43d0c34b141a163f3454652aa833d8c637b4a8b58a35e3a6324d9bbb14bbf7",
             "extract_dir": "deskflow-continuous-win-arm64-portable"
         }
     },
