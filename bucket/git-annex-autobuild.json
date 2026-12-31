@@ -1,11 +1,11 @@
 {
-    "version": "10.20261222-gdeec52e36e16a95480367560d9ac2c6d8f600f20",
+    "version": "10.20261222-gadb2c76acddb6d3ae17bea0344b76dc8ec560d53",
     "description": "Manage files with git, without comitting them.",
     "homepage": "https://git-annex.branchable.com/",
     "license": "AGPL-3.0-or-later",
     "bin": "usr/bin/git-annex.exe",
     "url": "https://downloads.kitenet.net/git-annex/autobuild/windows/git-annex-installer.exe#/dl.7z",
-    "hash": "e2e6427f1657ae7aec464eb2cdb2a6bab4ef331a92cd67e8bf2c0e954813097e",
+    "hash": "c98d7fa38cff8a7b5fc6de596e85e6818d3bf1bd1c4c72ec155b56e7c78b02f8",
     "checkver": {
         "url": "https://downloads.kitenet.net/git-annex/autobuild/windows/build-version",
         "regex": "([\\d\\D]+)"
